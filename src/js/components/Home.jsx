@@ -6,8 +6,14 @@ import Card from "./Card";
 const Home = () => {
   return (
     <div className="text-center">
-      <Navbar />
-      <Jumbotron />
+      
+      
+        
+		<div><Navbar /></div>
+	
+	
+        <div><Jumbotron /></div>
+      
       
       
       <div className="d-flex flex-wrap justify-content-center gap-4 my-5 p-3">
@@ -15,6 +21,7 @@ const Home = () => {
         <Card />
         <Card />
       </div>
+
     </div>
   );
 };

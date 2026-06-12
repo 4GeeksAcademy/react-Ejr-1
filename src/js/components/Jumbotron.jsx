@@ -7,7 +7,7 @@ const Jumbotron = () => {
         <h1 className="display-5 fw-bold">¡bienvenido a mi web!</h1>
         <p className="col-md-8 fs-4">
           esto es una prueba de Jumbotron, 
-          fondo claro 
+          Emmanuel Rodriguez 
         </p>
         <button className="btn btn-primary btn-lg" type="button">
           haz clic aquí
